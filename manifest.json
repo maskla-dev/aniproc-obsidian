@@ -1,0 +1,9 @@
+{
+  "id": "aniproc-obsidian",
+  "name": "Aniproc",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Renders Aniproc fenced code blocks as readable code.",
+  "author": "maskla-dev",
+  "isDesktopOnly": false
+}
